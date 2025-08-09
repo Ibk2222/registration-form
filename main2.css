@@ -1,0 +1,92 @@
+body{
+  margin: 50px;
+   background-color: #e0e5ec;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  
+  
+}
+form{
+  padding: 10px;
+  display: block;
+  flex-direction: column;
+ box-shadow: 10px 10px 20px #a3b1c6,
+            -10px -10px 20px white;
+  border-radius: 20px;
+}
+.forms{
+  display: block;
+  margin-bottom: 20px;
+}
+input{
+  width: 300px ;
+  height: 20px;
+  padding: 5px;
+  border-radius: 5px;
+  border: none;
+}
+option{
+   width: 300px ;
+  height: 20px;
+  padding: 5px;
+  border-radius: 5px;
+  border: none;
+}
+.submit{
+  padding: 10px;
+  width: 310px;
+  background-color: blue;
+ color: whitesmoke;
+ border-radius: 5px;
+}
+#img{
+  border: 1px solid black;
+}
+.t{
+  display: flex;
+  gap: 30px;
+}
+.kkk{
+  width:max-content ;
+  position: relative;
+}
+#tel{
+  padding-left: 50px;
+}
+.ddd{
+  position: absolute;
+  left: 0;
+  height: 30px;
+  border-radius: 5px;
+  border: none;
+  background-color: #fff;
+}
+
+textarea{
+  height: 90px;
+  width: 300px;
+  resize: none;
+
+}
+#submit{
+  cursor: pointer;
+  padding: 10px 80px;
+  background-color: blue;
+   border-radius: 10px;
+  color: #fff;
+  width: 300px ;
+  height: 40px;
+}
+.sms{
+ 
+  margin-bottom: 10px;
+}
+#submit:hover{
+  background-color: purple;
+  color: #fff;
+}
+.results{
+  padding-top: 10px;
+}
+#result{
+  width: 100%;
+}
